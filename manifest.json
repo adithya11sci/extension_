@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Shorts Auto Scroll",
+  "version": "1.0.0",
+  "description": "Automatically scrolls to the next YouTube Short when the current one ends",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.youtube.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
